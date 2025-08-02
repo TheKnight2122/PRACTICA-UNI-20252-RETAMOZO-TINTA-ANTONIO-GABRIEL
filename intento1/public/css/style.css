@@ -1,0 +1,202 @@
+:root {
+  --card-bg: #ffffff;
+  --text-color: #333;
+  --input-border: #ccc;
+  --button-bg: #2596be;
+  --button-color: white;
+  --button-hover-bg: #1d7ca6;
+  --link-color: #007bff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background {
+  height: 100%;
+  width: 100%;
+  background-image: url('../images/fondo1.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.overlay {
+  display: none;
+}
+
+.login-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.login-card {
+  background: var(--card-bg);
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  text-align: center;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: var(--text-color);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+button[type="submit"],
+.styled-button {
+  background: var(--button-bg);
+  color: var(--button-color);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover,
+.styled-button:hover {
+  background: var(--button-hover-bg);
+}
+
+.footer-links {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.footer-links a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Diseño visual de la tarjeta */
+.styled-login {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+  padding: 30px 20px;
+  max-width: 400px;
+}
+
+.login-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: contain;
+  background-color: #d9f1ff;
+  padding: 5px;
+}
+
+.login-title {
+  text-align: left;
+}
+
+.uni-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+  color: #0077b6;
+}
+
+.faculty {
+  font-size: 14px;
+  margin: 0;
+  color: #555;
+}
+
+.access-title {
+  font-size: 18px;
+  margin: 20px 0 15px;
+  color: #222;
+  font-weight: bold;
+}
+
+.styled-footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #007bff;
+}
+
+.styled-footer a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.styled-footer a:hover {
+  text-decoration: underline;
+}
+
+.styled-footer span {
+  margin: 0 6px;
+  color: #999;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input[type="text"],
+input[type="password"] {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #1ea4d9;
+  outline: none;
+}
+
+input,
+button {
+  font-family: 'Inter', sans-serif;
+}
+
+copyright {
+  font-size: 12px;
+  color: #999;
+  margin-top: 25px;
+  text-align: center;
+}
